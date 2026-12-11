@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>contacto - tecnofix</title>
+    <link rel="stylesheet" href="css/estilos.css" />
+  </head>
+  <body>
+    <header>
+      <h1>tecnofix</h1>
+      <p>reparacion de computadores, portatiles, celulares y accesorios en popayan</p>
+    </header>
+
+    <nav aria-label="navegacion principal">
+      <ul>
+        <li><a href="index.html">inicio</a></li>
+        <li><a href="servicios.html">servicios</a></li>
+        <li><a href="productos.html">productos</a></li>
+        <li><a href="nosotros.html">nosotros</a></li>
+        <li><a href="contacto.html" class="activo">contacto</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section aria-labelledby="titulo-datos">
+        <h2 id="titulo-datos">datos del taller</h2>
+        <address>
+          <p>taller: tecnofix popayan</p>
+          <p>ciudad: popayan, cauca</p>
+          <p>horario: lunes a sabado de 8:00 am a 6:00 pm</p>
+          <p>whatsapp: +57 300 000 0000</p>
+          <p>correo: contacto@tecnofixpopayan.com</p>
+        </address>
+      </section>
+
+      <section aria-labelledby="titulo-formulario">
+        <h2 id="titulo-formulario">solicitar revision o pedido</h2>
+        <p>llena el formulario para agendar una revision o pedir un accesorio.</p>
+
+        <form action="#" method="get">
+          <div class="campo">
+            <label for="nombre">nombre</label>
+            <input type="text" id="nombre" name="nombre" required />
+          </div>
+
+          <div class="campo">
+            <label for="correo">correo</label>
+            <input type="email" id="correo" name="correo" required />
+          </div>
+
+          <div class="campo">
+            <label for="celular">celular</label>
+            <input type="tel" id="celular" name="celular" required />
+          </div>
+
+          <div class="campo">
+            <label for="servicio">servicio</label>
+            <select id="servicio" name="servicio" required>
+              <option value="">elige una opcion</option>
+              <option value="mantenimiento-portatil">mantenimiento de portatil</option>
+              <option value="sistema-operativo">instalacion de sistema operativo</option>
+              <option value="cambio-pantalla">cambio de pantalla</option>
+              <option value="cambio-bateria">cambio de bateria</option>
+              <option value="instalacion-ssd">instalacion de ssd</option>
+              <option value="diagnostico">diagnostico general</option>
+              <option value="accesorio">pedido de accesorio</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="descripcion">descripcion</label>
+            <textarea id="descripcion" name="descripcion" rows="4" required></textarea>
+          </div>
+
+          <button type="submit" class="boton boton-acento">enviar</button>
+          <button type="reset" class="boton">limpiar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>tecnofix - todos los derechos reservados</p>
+      <address>popayan, cauca - atencion por whatsapp y en taller</address>
+    </footer>
+  </body>
+</html>
