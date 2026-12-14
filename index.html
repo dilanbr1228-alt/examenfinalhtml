@@ -1,97 +1,115 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TecnoFix - Inicio</title>
-  <link rel="stylesheet" href="css/estilos.css">
-</head>
-<body>
-  <header>
-    <h1>TecnoFix</h1>
-    <p>Tu tecnología, siempre funcionando</p>
-  </header>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tecnofix - inicio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>tecnofix</h1>
+      <p>tu tecnologia, siempre funcionando</p>
+    </header>
 
-  <nav>
-    <ul>
-      <li><a href="index.html" class="activo">Inicio</a></li>
-      <li><a href="servicios.html">Servicios</a></li>
-      <li><a href="productos.html">Productos</a></li>
-      <li><a href="nosotros.html">Nosotros</a></li>
-      <li><a href="contacto.html">Contacto</a></li>
-    </ul>
-  </nav>
-  <main>
-    <section class="banner">
-      <h2>Bienvenido a TecnoFix</h2>
-      <p>Reparamos computadores, portátiles y celulares en Popayán.</p>
-      <a class="boton boton-acento" href="contacto.html">Agendar revisión</a>
-    </section>
+    <nav aria-label="navegacion principal">
+      <ul>
+        <li><a href="index.html" class="activo">inicio</a></li>
+        <li><a href="servicios.html">servicios</a></li>
+        <li><a href="productos.html">productos</a></li>
+        <li><a href="nosotros.html">nosotros</a></li>
+        <li><a href="contacto.html">contacto</a></li>
+      </ul>
+    </nav>
 
-    <section>
-      <h2>Servicios destacados</h2>
-      <div class="tarjetas">
-        <article class="tarjeta">
-          <div class="icono"></div>
-          <h3>Reparación de computadores</h3>
-          <p>Diagnóstico, limpieza y cambio de piezas.</p>
-        </article>
-        <article class="tarjeta">
-          <div class="icono"></div>
-          <h3>Reparación de celulares</h3>
-          <p>Cambio de pantalla, batería y puertos de carga.</p>
-        </article>
-        <article class="tarjeta">
-          <div class="icono"></div>
-          <h3>Mantenimiento y software</h3>
-          <p>Formateo, instalación de programas y antivirus.</p>
-        </article>
-      </div>
-      <p class="centrado">
-        <a class="boton" href="servicios.html">Ver todos los servicios</a>
-      </p>
-    </section>
+    <main>
+      <section class="banner">
+        <h2>bienvenido a tecnofix</h2>
+        <p>reparamos computadores, portatiles y celulares en popayan.</p>
+        <a class="boton boton-acento" href="contacto.html">agendar revision</a>
+      </section>
 
-    <section>
-      <h2>Conoce TecnoFix</h2>
-      <figure>
-        <video controls>
-          <source src="video/promo.mp4" type="video/mp4">
-          Tu navegador no soporta la etiqueta de video.
-        </video>
-        <figcaption>Video promocional de TecnoFix</figcaption>
-      </figure>
-    </section>
-    <section>
-      <h2>Lo que dicen nuestros clientes</h2>
-      <div class="tarjetas">
-        <article class="testimonio">
-          <blockquote>
-            <p>Me cambiaron la pantalla del celular en una tarde y quedó como nuevo.</p>
-          </blockquote>
-          <p class="autor">Laura M. - Popayán</p>
-        </article>
-        <article class="testimonio">
-          <blockquote>
-            <p>Mi portátil estaba muy lento. Lo formatearon y ahora funciona perfecto.</p>
-          </blockquote>
-          <p class="autor">Carlos R. - Popayán</p>
-        </article>
-        <article class="testimonio">
-          <blockquote>
-            <p>Me explicaron todo con claridad y el precio fue justo. Los recomiendo.</p>
-          </blockquote>
-          <p class="autor">Andrea P. - Cauca</p>
-        </article>
-      </div>
-    </section>
+      <section>
+        <h2>servicios destacados</h2>
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <div class="icono">pc</div>
+            <h3>reparacion de computadores</h3>
+            <p>diagnostico, limpieza y cambio de piezas.</p>
+          </article>
+          <article class="tarjeta">
+            <div class="icono">movil</div>
+            <h3>reparacion de celulares</h3>
+            <p>cambio de pantalla, bateria y puertos de carga.</p>
+          </article>
+          <article class="tarjeta">
+            <div class="icono">soft</div>
+            <h3>mantenimiento y software</h3>
+            <p>formateo, instalacion de programas y antivirus.</p>
+          </article>
+        </div>
+        <p class="centrado">
+          <a class="boton" href="servicios.html">ver todos los servicios</a>
+        </p>
+      </section>
 
-  </main>
+      <section>
+        <h2>conoce tecnofix</h2>
 
-  <footer>
-    <p>&copy; 2026 TecnoFix - Todos los derechos reservados.</p>
-    <p>Popayán, Cauca | WhatsApp: <a href="tel:+573001234567">300 123 4567</a> | <a href="mailto:contacto@tecnofix.com">contacto@tecnofix.com</a></p>
-  </footer>
+        <figure>
+          <video controls>
+            <source src="video/promo.mp4" type="video/mp4" />
+            tu navegador no soporta la reproduccion de video html5.
+          </video>
+          <figcaption>video promocional de tecnofix</figcaption>
+        </figure>
 
-</body>
+        <figure class="video-youtube">
+          <iframe
+            src="https://www.youtube.com/embed/qSRQntr-akI"
+            title="video de tecnofix en youtube"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+          <figcaption>
+            mira tambien nuestro video en youtube:
+            <a href="http://www.youtube.com/watch?v=qSRQntr-akI" target="_blank" rel="noopener noreferrer">
+              ver en youtube
+            </a>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h2>lo que dicen nuestros clientes</h2>
+        <div class="tarjetas">
+          <article class="testimonio">
+            <blockquote>
+              <p>me cambiaron la pantalla del celular en una tarde y quedo como nuevo.</p>
+            </blockquote>
+            <p class="autor">laura m. - popayan</p>
+          </article>
+          <article class="testimonio">
+            <blockquote>
+              <p>mi portatil estaba muy lento. lo formatearon y ahora funciona perfecto.</p>
+            </blockquote>
+            <p class="autor">carlos r. - popayan</p>
+          </article>
+          <article class="testimonio">
+            <blockquote>
+              <p>me explicaron todo con claridad y el precio fue justo. los recomiendo.</p>
+            </blockquote>
+            <p class="autor">andrea p. - cauca</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 tecnofix - todos los derechos reservados.</p>
+      <address>
+        popayan, cauca | whatsapp: <a href="tel:+573001234567">300 123 4567</a>
+      </address>
+    </footer>
+  </body>
 </html>
